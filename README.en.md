@@ -9,7 +9,7 @@
 
 Thanks to all our supporters -- including you, we're able to collect so many stars over the years, with nearly zero promotion!
 
-<img  alt="image" src="https://api.star-history.com/svg?repos=loongson-community/areweloongyet&type=Date" />
+![Stargazers over time](https://api.star-history.com/svg?repos=loongson-community/areweloongyet&type=Date)
 
 ### License
 
