@@ -9,7 +9,7 @@
 
 感谢龙友们——您的自发支持，我们在几乎 0 宣发的前提下，做到了如下图所示的星标（Star）增长！
 
-<img  alt="image" src="https://api.star-history.com/svg?repos=loongson-community/areweloongyet&type=Date" />
+![本项目的星标数量变化图](https://api.star-history.com/svg?repos=loongson-community/areweloongyet&type=Date)
 
 ### 许可证
 
